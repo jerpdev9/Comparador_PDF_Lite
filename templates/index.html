@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparador PDF Lite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Banner -->
+    <header class="banner">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo" class="banner-logo">
+        <div class="banner-content">
+            <h1>Comparador PDF Lite</h1>
+        </div>
+        <a href="/" class="btn-portada">Gestión de Carpetas</a>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <!-- Sección izquierda -->
+        <div class="panel">
+            <div class="selector-section">
+                <label for="carpeta1">Carpeta 1:</label>
+                <select id="carpeta1" class="carpeta-selector">
+                    <option value="">Seleccione una carpeta...</option>
+                </select>
+            </div>
+            <div class="pdf-list-section">
+                <label for="pdfs1">PDFs disponibles:</label>
+                <select id="pdfs1" class="pdf-selector">
+                    <option value="">Seleccione una carpeta primero...</option>
+                </select>
+            </div>
+            <div class="viewer-section">
+                <iframe id="viewer1" class="pdf-viewer" src=""></iframe>
+            </div>
+        </div>
+
+        <!-- Sección derecha -->
+        <div class="panel">
+            <div class="selector-section">
+                <label for="carpeta2">Carpeta 2:</label>
+                <select id="carpeta2" class="carpeta-selector">
+                    <option value="">Seleccione una carpeta...</option>
+                </select>
+            </div>
+            <div class="pdf-list-section">
+                <label for="pdfs2">PDFs disponibles:</label>
+                <select id="pdfs2" class="pdf-selector">
+                    <option value="">Seleccione una carpeta primero...</option>
+                </select>
+            </div>
+            <div class="viewer-section">
+                <iframe id="viewer2" class="pdf-viewer" src=""></iframe>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>jerp9 - 2025</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+
